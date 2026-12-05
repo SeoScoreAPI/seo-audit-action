@@ -127,7 +127,7 @@ The standard audit covers, among others:
 | Plan | Price | Audits |
 |------|-------|--------|
 | Free | $0 | 20/mo |
-| Starter | $5/mo | 200/mo |
+| Starter | $9/mo | 200/mo |
 | Basic | $15/mo | 1,000/mo |
 | Pro | $39/mo | 5,000/mo |
 | Ultra | $99/mo | 25,000/mo |
